@@ -15,7 +15,7 @@ classifiers = [
 
 dependencies = [
     "alembic==1.20.1",
-    "apitally[fastapi]==1.0.0",
+    "apitally[fastapi]==1.0.1",
     "asgi-correlation-id==5.0.1",
     "asyncpg==0.32.0",
     "azure-monitor-opentelemetry==1.8.12",
@@ -28,19 +28,19 @@ dependencies = [
     "flower==2.2.0",
     "greenlet==3.5.6",
     "gunicorn==27.0.1",
-    "logfire==6.0.1",
+    "logfire==6.1.0",
     "msgpack-asgi==3.0.0",
     "opentelemetry-instrumentation-fastapi==0.66b2",
     "orjson==3.13.0",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.3",
-    "pyinstrument==5.1.3",
+    "pyinstrument==5.1.4",
     "python-ulid==4.2.0",
     "pyyaml==6.0.4",
     "redis==8.2.0",
     "rich==15.0.0",
-    "scalar-fastapi==1.11.0",
-    "sentry-sdk[fastapi]==3.0.0",
+    "scalar-fastapi==1.13.0",
+    "sentry-sdk[fastapi]==3.0.2",
     "shortuuid==1.0.13",
     "sqladmin==0.32.0",
     "sqlalchemy==2.1.9",
@@ -50,8 +50,8 @@ dependencies = [
     "taskiq==0.13.0",
     "taskiq-aio-pika==0.6.1",
     "taskiq-redis==1.2.4",
-    "typer==0.29.2",
-    "uvicorn[standard]==0.54.0",
+    "typer==0.29.3",
+    "uvicorn[standard]==0.55.0",
     "viztracer==1.1.1",
 ]
 
@@ -59,7 +59,7 @@ dependencies = [
 docs = [
     "mike==2.2.0",
     "mkdocs==1.6.1",
-    "mkdocs-git-revision-date-localized-plugin==1.7.0",
+    "mkdocs-git-revision-date-localized-plugin==1.7.3",
     "mkdocs-glightbox==0.5.3",
     "mkdocs-material==9.8.2",
     "mkdocs-redirects==1.2.3",
@@ -86,7 +86,7 @@ dev = [
     "pytest-xdist==3.8.0",
     "ruff==0.17.6",
     "sqlacodegen==4.0.4",
-    "ty==0.0.109",
+    "ty==0.0.115",
     "types-setuptools==84.2.0.20261122",
 ]
 
